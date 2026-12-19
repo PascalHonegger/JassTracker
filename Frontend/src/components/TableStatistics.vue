@@ -7,7 +7,7 @@ import { Bar, Chart, Grid, Tooltip } from "vue3-charts";
 import StatisticsContainer from "@/components/StatisticsContainer.vue";
 import { useContractStore } from "@/store/contract-store";
 import { maxScore, sumMultipliers } from "@/util/constants";
-import type { AxisConfig, Data } from "vue3-charts/src/types";
+import type { AxisConfig, Data } from "vue3-charts";
 
 const statisticsStore = useStatisticsStore();
 const contractStore = useContractStore();

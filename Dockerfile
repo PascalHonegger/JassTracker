@@ -1,5 +1,6 @@
 FROM node:26-alpine AS build_frontend
-RUN corepack enable
+COPY --from=ghcr.io/pnpm/pnpm:12-alpine /opt/pnpm /opt/pnpm
+RUN for bin in pnpm pn pnpx pnx; do ln -s "/opt/pnpm/$bin" "/usr/local/bin/$bin"; done
 COPY ./Frontend /home/node/src
 WORKDIR /home/node/src
 RUN pnpm i --frozen-lockfile

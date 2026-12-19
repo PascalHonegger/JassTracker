@@ -19,7 +19,8 @@ You can also manually start all components:
 ### Frontend
 ```shell
 cd Frontend
-# Make sure you've set up PNPM (https://pnpm.io/installation#using-corepack)
+# Install pnpm natively (https://pnpm.io/installation)
+curl -fsSL https://get.pnpm.io | sh -
 # Install NPM dependencies
 pnpm i
 # Start dev server

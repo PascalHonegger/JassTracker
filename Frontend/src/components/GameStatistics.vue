@@ -6,7 +6,7 @@ import type { WebGameStatistics } from "@/services/web-model";
 import { Bar, Chart, Grid, Line, Marker, Tooltip } from "vue3-charts";
 import StatisticsContainer from "@/components/StatisticsContainer.vue";
 import { maxScore } from "@/util/constants";
-import type { AxisConfig, Data } from "vue3-charts/src/types";
+import type { AxisConfig, Data } from "vue3-charts";
 
 const statisticsStore = useStatisticsStore();
 
