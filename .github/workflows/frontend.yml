@@ -14,16 +14,11 @@ jobs:
   frontend:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: pnpm/action-setup@v6
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3.2.0
         with:
-          package_json_file: Frontend/package.json
-      - uses: actions/setup-node@v6
-        with:
-          node-version: 26
-          cache: pnpm
-          cache-dependency-path: Frontend/pnpm-lock.yaml
-      - run: pnpm i
-        working-directory: Frontend
+          working-directory: Frontend
+          node-version-file: ../.nvmrc
+          cache: true
       - run: pnpm lint
         working-directory: Frontend
