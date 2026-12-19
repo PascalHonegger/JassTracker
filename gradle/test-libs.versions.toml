@@ -1,10 +1,10 @@
 [versions]
-kotlin = "2.4.0"
-ktor = "3.5.1"
-mockk = "1.14.11"
+kotlin = "2.5.0"
+ktor = "3.6.3"
+mockk = "1.14.13"
 testcontainers = "2.0.5"
-kover = "0.9.8"
-versions = "0.54.0"
+kover = "0.9.11"
+versions = "0.67.0"
 
 [libraries]
 kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test-junit5", version.ref = "kotlin" }
@@ -16,4 +16,4 @@ testcontainers-postgresql = { module = "org.testcontainers:testcontainers-postgr
 
 [plugins]
 kover = { id = "org.jetbrains.kotlinx.kover", version.ref = "kover" }
-versions = { id = "com.github.ben-manes.versions", version.ref = "versions" }
+versions = { id = "io.github.ben-manes.versions", version.ref = "versions" }
