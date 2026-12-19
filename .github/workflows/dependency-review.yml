@@ -9,7 +9,7 @@ jobs:
       contents: read
     steps:
     - name: 'Dependency Review'
-      uses: actions/dependency-review-action@v5
+      uses: actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec # v5.0.1
       with:
         retry-on-snapshot-warnings: true
         retry-on-snapshot-warnings-timeout: 600

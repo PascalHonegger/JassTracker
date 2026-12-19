@@ -8,7 +8,7 @@ import { useContractStore } from "@/store/contract-store";
 import { maxScore } from "@/util/constants";
 import { useAuthStore } from "@/store/auth-store";
 import { assertNonNullish } from "@/util/assert";
-import type { AxisConfig } from "vue3-charts/src/types";
+import type { AxisConfig } from "vue3-charts";
 
 const statisticsStore = useStatisticsStore();
 const contractStore = useContractStore();
